@@ -1,0 +1,33 @@
+/* CARDS CONTAINER */
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+/* EACH CARD */
+.card-product {
+  width: 250px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+}
+
+/* IMAGE INSIDE CARD */
+.card-product img {
+  height: 100px;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.card-product h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.card-product p {
+  color: #777;
+  font-size: 14px;
+}

@@ -1,0 +1,29 @@
+/* HERO BANNER */
+.banner {
+  background-image: url("../images/background.png");
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+  color: white;
+}
+.banner .btn {
+  font-size: 18px;
+  padding: 14px 28px;
+  color: rgb(22, 178, 92);
+}
+
+.banner h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.banner h2 {
+  text-align: center;
+}
+
+.banner p {
+  font-size: 20px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
